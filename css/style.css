@@ -1,8 +1,14 @@
 /* Base styles, including fonts, headings, links, buttons, etc. can be found in base.css */
 
-/* You can copy and paste that CSS into your main style.css or keep it as a separate file and link both in your HTML files. */
+/* body */
+#main {
+    background-color: var(--primary-bg);
+    text-align: center;
+    
+}
 
-/* ====== Add your CSS here ======== */
-
-
-
+/* footer */
+.site-footer {
+    background-color: var(--primary-bg);
+    text-align: center;
+}

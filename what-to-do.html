@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Basic responsive page starter with semantic HTML, modern CSS, and accessibility-friendly patterns.">
+    <title>Spots | What to Do</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="topbar">
+            <a href="index.html" class="logo">Curitiba Essentials</a>
+
+            <button type="button" class="menu-button" aria-controls="menu" aria-expanded="false"
+                aria-label="Open navigation menu">
+                <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+
+        <nav aria-label="Primary">
+            <ul id="menu" class="menu">
+                <li class="has-submenu">
+                    <a href="">Places to Go</a>
+                    <ul class="submenu">
+                        <li><a href="where-to-stay.html">Where to Stay</a></li>
+                        <li><a href="what-to-do.html" aria-current="page">What to Do</a></li>
+                        <li><a href="where-to-eat.html">Where to Eat</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="getting-around.html">Getting Around</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <h1>What to Do</h1>
+        <a href="green-space.html">Parks &amp; Green Spaces</a>
+    </main>
+
+    <footer class="site-footer">
+
+        <p>Created by Karine Mattos 2025</p>
+
+    </footer>
+
+    <!-- Leave this as the last thing before the closing /body tag -->
+    <!-- jQuery via CDN with modern dynamic fallback -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+    <script>
+        if (!window.jQuery) {
+            const fallback = document.createElement('script');
+            fallback.src = 'js/vendor/jquery-3.7.1.min.js';
+            fallback.defer = true;
+            document.head.appendChild(fallback);
+        }
+    </script>
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

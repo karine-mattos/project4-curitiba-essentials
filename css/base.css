@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 /* If you use @import for your fonts, it needs to go 
 at the top of the CSS file before any other styles. 
 Replace the above @import with your own or use <link> elements in the HTML*/
@@ -15,37 +15,43 @@ CSS Variables
 :root {
     /* ------------------------------- Colors -----------------------------*/
     /* Base semantic palette */
-     
-    --primary-color: #222222; /* Primary text color */
-    --primary-bg: #ffffff;   /* Primary background color */
-    --secondary-color: #f8f7f7; /* Secondary/alternative text color */
-    --secondary-bg: #135C52;   /* Secondary/alternative background color */
-    --accent-color: #E45F2B;   /* Accent or brand color */
-    --accent-color2: #F6C445;  /* Secondary accent color */
+
+    --primary-color: #303336;
+    /* Primary text color */
+    --primary-bg: #FEFEFD;
+    /* Primary background color */
+    --secondary-color: #FEFEFD;
+    /* Secondary/alternative text color */
+    --secondary-bg: #90B69A;
+    /* Secondary/alternative background color */
+    --accent-color: #183E2F;
+    /* Accent or brand color */
+    --accent-color2: #D9A441;
+    /* Secondary accent color */
 
 
     /* Link + Button specific tokens */
-    --link-color: #0b57d0; /* Primary link/action color */
-    --link-hover-color: #0945a6; /* Darker for hover/focus */
-    --link-visited-color: #5a35a6; /* Distinct visited state */
-    --button-bg: var(--link-color); /* Primary button color (matches link) */
-    --button-hover-bg: var(--link-hover-color); /* Hover button color (matches link hover) */
-    --button-text-color: #ffffff; /* Accessible contrast on button bg */
-    
-    /* Secondary link colors for use with secondary-bg color */
-    --secondary-link-color: #f4b71c;
-    --secondary-link-hover-color: #f9d67f;
-    --secondary-link-visited-color: #eec283;
+    --link-color: #90B69A;
+    /* Primary link/action color */
+    --link-hover-color: #183E2F;
+    /* Darker for hover/focus */
+    --link-visited-color: #183E2F;
+    /* Distinct visited state */
+    --button-bg: var(--link-color);
+    /* Primary button color (matches link) */
+    --button-hover-bg: var(--link-hover-color);
+    /* Hover button color (matches link hover) */
+    --button-text-color: #FEFEFD;
+    /* Accessible contrast on button bg */
 
-    /* Header and Footer colors
-        If you want these to be different than the rest of the page. 
-        you can reuse previous variables or define new ones here */
-    --headerFooter-color: #eee;
-    --headerFooter-bg: #333;
+    /* Secondary link colors for use with secondary-bg color */
+    --secondary-link-color: #567A97;
+    --secondary-link-hover-color: #38495A;
+    --secondary-link-visited-color: #38495A;
 
     /* ------------------------------- Typography -----------------------------*/
-    --font-primary: 'Lexend', sans-serif;
-    --font-heading: 'Merriweather', serif;
+    --font-primary: 'Poppins', sans-serif;
+    --font-heading: 'Inter', sans-serif;
 
     /* Font sizes ----------- */
     /* base font size. This is what rem units are calculated from */
@@ -56,15 +62,15 @@ CSS Variables
   https://baseline.is/tools/type-scale-generator/
   Scale used below: 1.3333 - Perfect Fourth
    */
-    --text-size-xs: 0.56rem;
-    --text-size-sm: 0.75rem;
+    --text-size-xs: 0.64rem;
+    --text-size-sm: 0.8rem;
     --text-size-md: 1rem;
-    --text-size-lg: 1.33rem;
-    --text-size-xl: 1.78rem;
-    --text-size-2xl: 2.37rem;
-    --text-size-3xl: 3.16rem;
-    --text-size-4xl: 4.21rem;
-    --text-size-5xl: 5.61rem;
+    --text-size-lg: 1.25rem;
+    --text-size-xl: 1.56rem;
+    --text-size-2xl: 1.95rem;
+    --text-size-3xl: 2.44rem;
+    --text-size-4xl: 3.05rem;
+    --text-size-5xl: 3.81rem;
 
 
     /* ------------------------------- Spacing -----------------------------*/
@@ -74,6 +80,15 @@ CSS Variables
     --spacing-lg: calc(var(--font-size-base) * 2);
     --spacing-xl: calc(var(--font-size-base) * 3);
     --spacing-2xl: calc(var(--font-size-base) * 4);
+
+    --ease-standard: cubic-bezier(0.25, 0.1, 0.25, 1);
+    /* ease in and out */
+    --ease-in: cubic-bezier(0.42, 0, 1, 1);
+    /* ease in */
+    --ease-out: cubic-bezier(0, 0, 0.58, 1);
+    /* ease out */
+    --ease-in-out: cubic-bezier(0.42, 0, 0.58, 1);
+    /* more pronounced ease in/out */
 }
 
 /* ------------ ennd of CSS Variables ------------- */
@@ -140,7 +155,7 @@ html {
 
 body {
     font-family: var(--font-primary);
-    font-weight: false;
+    font-weight: 400;
     line-height: 1.65;
     font-size: var(--text-size-md);
 }
@@ -176,7 +191,7 @@ h3,
 h4,
 h5 {
     font-family: var(--font-heading);
-    font-weight: true;
+    font-weight: 700;
     line-height: 1.15;
     margin-bottom: var(--spacing-sm);
     margin-top: var(--spacing-xl);
@@ -251,8 +266,6 @@ button:hover,
 button:focus,
 .btn:focus {
     background: var(--button-hover-bg);
-    outline: 2px solid var(--button-hover-bg);
-    outline-offset: 2px;
 }
 
 /* ------------------- Responsive Media ---------------- 
