@@ -7,6 +7,7 @@
     <meta name="description"
         content="Basic responsive page starter with semantic HTML, modern CSS, and accessibility-friendly patterns.">
     <title>Spots | Parks &amp; Green Spaces</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/nav.css">
     <link rel="stylesheet" href="css/style.css">
@@ -29,7 +30,7 @@
         <nav aria-label="Primary">
             <ul id="menu" class="menu">
                 <li class="has-submenu">
-                    <a href="">Places to Go</a>
+                    <a href="index.html">Places to Go</a>
                     <ul class="submenu">
                         <li><a href="where-to-stay.html">Where to Stay</a></li>
                         <li><a href="what-to-do.html" aria-current="page">What to Do</a></li>
@@ -37,34 +38,273 @@
                     </ul>
                 </li>
 
-                <li><a href="getting-around.html">Getting Around</a></li>
                 <li><a href="about.html">About</a></li>
             </ul>
         </nav>
     </header>
 
     <main id="main">
-        <h1>What to Do</h1>
+        <h1>Parks &amp; Green Spaces</h1>
+        <section class="page-hero">
+            <figure class="hero-single"><img src="images/banner/barigui-valeria-rolim.jpg" alt="Barigui Park">
+
+                <p class="figcaption">
+                    <a href="https://turismo.curitiba.pr.gov.br/fotos/parque-barigui/3465/1624/" target="_blank"
+                        rel="noopener noreferrer">Photo by Valeria Rolim/CTUR</a>
+                </p>
+            </figure>
+
+            <div class="hero-content">
+                <h2>Ecological Capital</h2>
+                <p>Curitiba is often called “a Capital Ecológica do Brasil” (Brazil’s Ecological Capital), and it is
+                    easy to see why. The city is full of parks and gardens that feel calm, safe, and easy to explore,
+                    from postcard views to quiet walking paths.
+                </p>
+            </div>
+        </section>
+
+        <p>Spending time in Curitiba’s green spaces is one of the best ways to understand the city. The parks are not
+            just pretty places to take photos, they are part of how Curitiba was planned, with areas designed for
+            walking, relaxing, and protecting nature inside the city. You can visit iconic spots like the Jardim
+            Botânico, sit by lakes and wooded trails, or stop at viewpoints and picnic areas for a quiet break between
+            attractions. Many parks are free, well-maintained, and simple to reach, so it is easy to add one or two to
+            your day and still have time for museums, cafés, and other neighborhoods.
+        </p>
+
+        <section aria-labelledby="gallery-title">
+            <h2 id="gallery-title">Paks &amp; Green Spaces</h2>
+            <ul class="gallery">
+                <li>
+                    <figure>
+                        <a href="images/banner/christian-costa-WJVVPmPU5zs-unsplash.jpg" class="glightbox"
+                            data-gallery="What-to-do" data-title="Tanguá Park"
+                            data-description="A dramatic park built around old quarries, with lookout terraces, waterfalls, and one of the best panoramic views in the city. It’s especially beautiful near golden hour, when the stone walls and lake glow. Photo by Christian Costa"
+                            aria-label="Open larger view: Tanguá Park" data-type="image">
+                            <img src="images/square/christian-costa-WJVVPmPU5zs-unsplash.jpg" alt="Tanguá Park"
+                                loading="lazy">
+                        </a>
+
+                        <figcaption class="figcaption-gallery"><a
+                                href="https://unsplash.com/photos/white-and-brown-concrete-building-under-blue-sky-during-daytime-WJVVPmPU5zs?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+                                target="_blank" rel="noopener noreferrer">Photo by Christian Costa</a>
+                        </figcaption>
+                    </figure>
+                    <p class="gallery-desc"><strong class="emphasis">Tanguá Park</strong><br><br>
+                        Address: Rua Oswaldo Maciel, 97 – Taboão<br><br>
+                        Daily: 6AM–10PM </p>
+                </li>
+
+                <li>
+                    <figure>
+                        <a href="images/banner/tingui-lucilia-guimaraes.jpg" class="glightbox" data-gallery="What-to-do"
+                            data-title="Tingui Park"
+                            data-description="A calmer, scenic park along the river with long paths, trees, and space to walk or ride a bike without feeling crowded. It is also home to cultural highlights like the Ukrainian Memorial. Photo by Lucilia Guimaraes/SMCS"
+                            aria-label="Open larger view: Tingui Park" data-type="image">
+                            <img src="images/square/tingui-lucilia-guimaraes.jpg" alt="Curitiba’s Main Market"
+                                loading="lazy">
+                        </a>
+
+                        <figcaption class="figcaption-gallery"><a
+                                href="https://turismo.curitiba.pr.gov.br/fotos/parque-tingui/3570/1677/" target="_blank"
+                                rel="noopener noreferrer">Photo by Lucilia Guimaraes/SMCS</a>
+                        </figcaption>
+                    </figure>
+                    <p class="gallery-desc"><strong class="emphasis">Tingui Park</strong><br><br>
+                        Address: Av. Fredolin Wolf, 1799 – Santa Felicidade<br><br>
+                        Daily: 6AM–8PM</p>
+                </li>
+
+                <li>
+                    <figure>
+                        <a href="images/banner/botanico-pedro-ribas.jpg" class="glightbox" data-gallery="What-to-do"
+                            data-title="Botanical Garden"
+                            data-description="Curitiba’s postcard park, famous for its glass greenhouse inspired by European architecture and its perfectly designed gardens. It’s a great place for photos, a peaceful stroll, and a quick nature break close to downtown. Photo by Pedro Ribas/SMCS"
+                            aria-label="Open larger view: Botanical Garden" data-type="image">
+                            <img src="images/square/botanico-pedro-ribas.jpg" alt="Botanical Garden" loading="lazy">
+                        </a>
+
+                        <figcaption class="figcaption-gallery"><a
+                                href="https://turismo.curitiba.pr.gov.br/fotos/jardim-botanico/3650/100/"
+                                target="_blank" rel="noopener noreferrer">Photo by Pedro Ribas/SMCS</a>
+                        </figcaption>
+                    </figure>
+                    <p class="gallery-desc"><strong class="emphasis">Botanical Garden</strong><br><br>
+                        Address: R. Engenheiro Roguski, 350 – Jardim Botânico<br><br>
+                        Daily: 6AM–8PM</p>
+                </li>
+
+                <li>
+                    <figure>
+                        <a href="images/banner/barigui-valeria-rolim.jpg" class="glightbox" data-gallery="What-to-do"
+                            data-title="Barigui Park"
+                            data-description="One of Curitiba’s most popular parks, with a big lake, wide walking and biking paths, and lots of open space for a slow afternoon. Come for the sunset views, capybara spotting, and the relaxed local vibe. Photo by Valeria Rolim/CTUR"
+                            aria-label="Open larger view: Barigui Park" data-type="image">
+                            <img src="images/square/barigui-valeria-rolim.jpg" alt="Barigui Park" loading="lazy">
+                        </a>
+
+                        <figcaption class="figcaption-gallery"><a
+                                href="https://turismo.curitiba.pr.gov.br/fotos/parque-barigui/3465/1624/"
+                                target="_blank" rel="noopener noreferrer">Photo by Valeria Rolim/CTUR</a>
+                        </figcaption>
+                    </figure>
+                    <p class="gallery-desc"><strong class="emphasis">Barigui Park</strong><br><br>
+                        Address: Av. Cândido Hartmann, 3255 – Santo Inácio<br><br>
+                        Daily: 24 hours</p>
+                </li>
+
+                <li>
+                    <figure>
+                        <a href="images/banner/lourenco-lucilia-guimaraes.jpg" class="glightbox"
+                            data-gallery="What-to-do" data-title="São Lourenço Park"
+                            data-description="A quiet green space with a lake, trails, and shaded areas that feel perfect for reading, picnicking, or slowing down. The park also has a cultural area and is a nice option when you want something less touristy. Photo by Lucilia Guimaraes/SMCS"
+                            aria-label="Open larger view: São Lourenço Park" data-type="image">
+                            <img src="images/square/lourenco-lucilia-guimaraes.jpg" alt="São Lourenço Park"
+                                loading="lazy">
+                        </a>
+
+                        <figcaption class="figcaption-gallery"><a
+                                href="https://turismo.curitiba.pr.gov.br/fotos/parque-sao-lourenco/3674/62/"
+                                target="_blank" rel="noopener noreferrer">Photo by Lucilia Guimaraes/SMCS</a>
+                        </figcaption>
+                    </figure>
+                    <p class="gallery-desc"><strong class="emphasis">São Lourenço Park</strong><br><br>
+                        Address: Rua Mateus Leme, 4817 – São Lourenço<br><br>
+                        Daily: 6AM–10PM</p>
+                </li>
+
+                <li>
+                    <figure>
+                        <a href="images/banner/bosque-ricardo-almeida.jpg" class="glightbox" data-gallery="What-to-do"
+                            data-title="Bosque Alemão"
+                            data-description="A charming forest park with wooden pathways, viewpoints, and the Hansel and Gretel “Witch’s House” story spot. It feels like a fairytale walk in the middle of the city, especially on cooler days. Photo by Ricardo Almeida/SMCS"
+                            aria-label="Open larger view: Bosque Alemão" data-type="image">
+                            <img src="images/square/bosque-ricardo-almeida.jpg" alt="Bosque Alemão:" loading="lazy">
+                        </a>
+
+                        <figcaption class="figcaption-gallery"><a
+                                href="https://turismo.curitiba.pr.gov.br/fotos/bosque-alemao/152/77/" target="_blank"
+                                rel="noopener noreferrer">Photo by Ricardo Almeida/SMCS</a>
+                        </figcaption>
+                    </figure>
+                    <p class="gallery-desc"><strong class="emphasis">Bosque Alemão</strong><br><br>
+                        Address: Rua Schubert, 171 – Vista Alegre<br><br>
+                        Daily: 8AM–8PM</p>
+                </li>
+
+                <li>
+                    <figure>
+                        <a href="images/banner/momerial-daniel-castellano.jpg" class="glightbox"
+                            data-gallery="What-to-do" data-title="Ukrainian Memorial"
+                            data-description="A small cultural area inside Parque Tingui that celebrates Ukrainian heritage, with a traditional wooden chapel and local crafts. It’s a quick visit, but it adds a unique, cultural stop to your park day. Photo by Daniel Castellano/SMCS"
+                            aria-label="Open larger view: Ukrainian Memorial" data-type="image">
+                            <img src="images/square/momerial-daniel-castellano.jpg" alt="Ukrainian Memorial"
+                                loading="lazy">
+                        </a>
+
+                        <figcaption class="figcaption-gallery"><a
+                                href="https://turismo.curitiba.pr.gov.br/fotos/memorial-ucraniano/3684/60/"
+                                target="_blank" rel="noopener noreferrer">Photo by Daniel Castellano/SMCS</a>
+                        </figcaption>
+                    </figure>
+                    <p class="gallery-desc"><strong class="emphasis">Ukrainian Memorial</strong><br><br>
+                        Address: Rua Dr. Mbá de Ferrante, 1116 – São João<br><br>
+                        Tuesday–Sunday: 10AM–6PM</p>
+                </li>
+
+                <li>
+                    <figure>
+                        <a href="images/banner/unilivre-cesar-brustolin.jpg" class="glightbox" data-gallery="What-to-do"
+                            data-title="Unilivre (Bosque Zaninelli)"
+                            data-description="A beautiful nature-and-architecture spot built around a lake, with wooden walkways and a structure that blends into the landscape. It’s one of the most peaceful places to slow down and enjoy Curitiba’s “ecological city” identity. Photo by Cesar Brustolin/SMCS"
+                            aria-label="Open larger view: Unilivre (Bosque Zaninelli)" data-type="image">
+                            <img src="images/square/unilivre-cesar-brustolin.jpg" alt="Unilivre (Bosque Zaninelli)"
+                                loading="lazy">
+                        </a>
+
+                        <figcaption class="figcaption-gallery"><a
+                                href="https://turismo.curitiba.pr.gov.br/fotos/bosque-zaninelli-unilivre/3647/1720/"
+                                target="_blank" rel="noopener noreferrer">Photo by Cesar Brustolin/SMCS</a>
+                        </figcaption>
+                    </figure>
+                    <p class="gallery-desc"><strong class="emphasis">Unilivre (Bosque Zaninelli)</strong><br><br>
+                        Address: Rua Victor Benato, 210 – Pilarzinho<br><br>
+                        Daily: 8AM–6PM</p>
+                </li>
+
+            </ul>
+            <p class="tip">Tip: Click thumbnails to enlarge. Then swipe left/right to move between images (or use arrow
+                keys on desktop).<br><br><br><br></p>
+
+        </section>
+
+        <div class="places-grid">
+            <article class="attractions">
+                <figure class="figure">
+                    <img src="images/square/pexels-daniel-januario-1127884405-20896462.jpg" alt="Barbecue">
+                    <figcaption class="figcaption-places"><a
+                            href="https://www.pexels.com/photo/churrasco-barbecue-20896462" target="_blank"
+                            rel="noopener noreferrer">Photo
+                            by Daniel Januario</a>
+
+                    </figcaption>
+                </figure>
+                <h3>Where to Eat</h3>
+                <p>Classic Curitiba food from cheap bites to nice dinners.</p>
+                <a class="card-button" href="where-to-eat.html" aria-label="View details">View</a>
+            </article>
+
+            <article class="attractions">
+                <figure class="figure">
+                    <img src="images/square/hotel-daniel-castellano.jpg" alt="Historic Downtown">
+                    <figcaption class="figcaption-places"><a
+                            href="https://turismo.curitiba.pr.gov.br/fotos/setor-historico/3689/1723/" target="_blank"
+                            rel="noopener noreferrer">Photo by Daniel
+                            Castellano</a>
+                    </figcaption>
+                </figure>
+                <h3>Where to Stay</h3>
+                <p>Find neighborhoods and Cafes options for every travel style.</p>
+                <a class="card-button" href="where-to-stay.html" aria-label="View details">View</a>
+            </article>
+
+            <article class="attractions">
+                <figure class="figure">
+                    <img src="images/square/museu-cesar-brustolin.jpg" alt="Oscar Niemeyer Museum">
+                    <figcaption class="figcaption-places"><a
+                            href="https://turismo.curitiba.pr.gov.br/fotos/museu-oscar-niemeyer/3664/1721/"
+                            target="_blank" rel="noopener noreferrer">Photo by Cesar
+                            Brustolin/SMCS</a>
+
+                    </figcaption>
+                </figure>
+                <h3>What to Do</h3>
+                <p>Top parks, museums, and iconic spots ideas for a perfect day.</p>
+                <a class="card-button" href="what-to-do.html" aria-label="View details">View</a>
+            </article>
+
+        </div>
+
     </main>
 
     <footer class="site-footer">
 
-        <p>Created by Karine Mattos 2025</p>
+        <p>Created by Karine Mattos @ 2025</p>
 
     </footer>
 
-    <!-- Leave this as the last thing before the closing /body tag -->
-    <!-- jQuery via CDN with modern dynamic fallback -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"
-        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
     <script>
         if (!window.jQuery) {
             const fallback = document.createElement('script');
             fallback.src = 'js/vendor/jquery-3.7.1.min.js';
-            fallback.defer = true;
             document.head.appendChild(fallback);
         }
     </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
     <script src="js/main.js" defer></script>
 </body>
 

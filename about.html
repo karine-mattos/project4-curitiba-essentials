@@ -7,6 +7,7 @@
     <meta name="description"
         content="Basic responsive page starter with semantic HTML, modern CSS, and accessibility-friendly patterns.">
     <title>About</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/nav.css">
     <link rel="stylesheet" href="css/style.css">
@@ -29,7 +30,7 @@
         <nav aria-label="Primary">
             <ul id="menu" class="menu">
                 <li class="has-submenu">
-                    <a href="">Places to Go</a>
+                    <a href="index.html">Places to Go</a>
                     <ul class="submenu">
                         <li><a href="where-to-stay.html">Where to Stay</a></li>
                         <li><a href="what-to-do.html">What to Do</a></li>
@@ -37,7 +38,6 @@
                     </ul>
                 </li>
 
-                <li><a href="getting-around.html">Getting Around</a></li>
                 <li><a href="about.html" aria-current="page">About</a></li>
             </ul>
         </nav>
@@ -45,26 +45,111 @@
 
     <main id="main">
         <h1>About</h1>
+        <div class="about">
+            <p>Oi, I’m Karine, or just Ka (pronounced “kah” /kɑː/), a designer based in New York City, originally from
+                Curitiba, Brazil. Before switching careers, I worked as a travel agent for years, planning trips,
+                building
+                itineraries, and learning what people actually need when they’re trying to understand a new place. Even
+                now
+                that I’m in design, I still think like someone who loves maps, neighborhoods, and the small details that
+                make a city feel real.</p>
+            <p>Curitiba has always been that kind of city for me. It’s modern and calm, full of parks and smart urban
+                planning, but it’s also layered with culture, food, and little surprises that you only notice when you
+                slow
+                down. The funny part is that outside of Brazil, a lot of people barely know it exists. When someone
+                thinks
+                “Brazil,” they usually jump straight to Rio or São Paulo. Curitiba rarely makes the list, even though
+                it’s
+                one of the most enjoyable cities to explore, especially if you like a slower pace, good coffee, green
+                spaces, and a more local vibe.</p>
+            <p>This website is my way of bringing my two worlds together. Travel taught me how to organize information
+                in a
+                way that feels simple and helpful. Design taught me how to shape that information into a clean
+                experience
+                that people actually want to use. So this guide is part love letter, part practical tool: a curated
+                introduction to Curitiba’s neighborhoods, food, landmarks, and green spaces, with quick explanations,
+                visual
+                references, and recommendations that are easy to follow.</p>
+            <p>I’m not trying to make Curitiba look like a “tourist brochure” version of itself. I want it to feel
+                honest.
+                Some places are iconic and deserve the hype, like the Jardim Botânico or the Museu Oscar Niemeyer. Other
+                spots are more everyday, like markets, cafés, and fairs that show what daily life looks like. My goal is
+                to
+                help you see the city the way I do: not as a checklist, but as a place with personality. Whether you’re
+                visiting for a weekend, planning a longer trip, or you just want to understand Curitiba better, I hope
+                this
+                guide helps you feel oriented, inspired, and excited to explore.</p>
+            <p> If you want to see more of my design work, you can check out my
+                <a href="https://kamtts.myportfolio.com/" target="_blank" rel="noopener noreferrer">portfolio</a>.
+                I share ongoing projects and process on Instagram too at <a href="https://www.instagram.com/kamtts.design/" target="_blank"
+                    rel="noopener noreferrer">@kamtts.design</a>.
+                This guide is also part of that journey, a project where I get to combine storytelling, visual design,
+                and a
+                city that will always feel like home.
+            </p>
+        </div>
+    <div class="places-grid">
+        <article class="attractions">
+            <figure class="figure">
+                <img src="images/square/hotel-daniel-castellano.jpg" alt="Historic Downtown">
+                <figcaption class="figcaption-places"><a
+                        href="https://turismo.curitiba.pr.gov.br/fotos/setor-historico/3689/1723/" target="_blank"
+                        rel="noopener noreferrer">Photo by Daniel
+                        Castellano</a>
+                </figcaption>
+            </figure>
+            <h3>Where to Stay</h3>
+            <p>Find neighborhoods and budget-friendly options for every travel style.</p>
+            <a class="card-button" href="where-to-stay.html" aria-label="View details">View</a>
+        </article>
+        <article class="attractions">
+            <figure class="figure">
+                <img src="images/square/museu-cesar-brustolin.jpg" alt="Oscar Niemeyer Museum">
+                <figcaption class="figcaption-places"><a
+                        href="https://turismo.curitiba.pr.gov.br/fotos/museu-oscar-niemeyer/3664/1721/" target="_blank"
+                        rel="noopener noreferrer">Photo by Cesar
+                        Brustolin/SMCS</a>
+
+                </figcaption>
+            </figure>
+            <h3>What to Do</h3>
+            <p>Top parks, museums, and iconic spots ideas for a perfect day.</p>
+            <a class="card-button" href="what-to-do.html" aria-label="View details">View</a>
+        </article>
+        <article class="attractions">
+            <figure class="figure">
+                <img src="images/square/pexels-daniel-januario-1127884405-20896462.jpg" alt="Barbecue">
+                <figcaption class="figcaption-places"><a href="https://www.pexels.com/photo/churrasco-barbecue-20896462"
+                        target="_blank" rel="noopener noreferrer">Photo
+                        by Daniel Januario</a>
+
+                </figcaption>
+            </figure>
+            <h3>Where to Eat</h3>
+            <p>Classic Curitiba food from cheap bites to nice dinners.</p>
+            <a class="card-button" href="where-to-eat.html" aria-label="View details">View</a>
+        </article>
+    </div>
+
     </main>
 
     <footer class="site-footer">
 
-        <p>Created by Karine Mattos 2025</p>
+        <p>Created by Karine Mattos @ 2025</p>
 
     </footer>
 
-    <!-- Leave this as the last thing before the closing /body tag -->
-    <!-- jQuery via CDN with modern dynamic fallback -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"
-        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
     <script>
         if (!window.jQuery) {
             const fallback = document.createElement('script');
             fallback.src = 'js/vendor/jquery-3.7.1.min.js';
-            fallback.defer = true;
             document.head.appendChild(fallback);
         }
     </script>
+
     <script src="js/main.js" defer></script>
 </body>
 

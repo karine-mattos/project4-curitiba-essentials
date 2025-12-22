@@ -1,7 +1,11 @@
 .site-header {
     background: var(--primary-bg);
     color: var(--primary-color);
-    font-family: var(--font-primary);
+    font-family: var(--font-base);
+    box-shadow: 0 1px 1px #00000026;
+    position: relative;
+    z-index: 50;
+
 }
 
 .site-header .topbar {
@@ -18,21 +22,26 @@
     color: var(--primary-color);
     text-decoration: none;
     padding-left: 0;
+    font-size: var(--text-size-2xl);
     font-weight: 400;
-    font-size: var(--text-size-xl);
+    color: var(--accent-color);
 }
 
 /* Medium screens */
 @media (min-width: 768px) {
     .site-header .logo {
         font-size: var(--text-size-3xl);
+        font-weight: 400;
+        color: var(--accent-color);
     }
 }
 
 /* Large desktop */
 @media (min-width: 1200px) {
     .site-header .logo {
-        font-size: var(--text-size-4xl);
+        font-size: calc(var(--text-size-5xl) * 1.2);
+        font-weight: 400;
+        color: var(--accent-color);
     }
 }
 
@@ -164,6 +173,12 @@
     background: var(--primary-bg);
 }
 
+@media (max-width: 959px) {
+  .submenu li:last-child {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  }
+}
+
 .submenu li+li {
     border-top: 1px solid rgba(0, 0, 0, 0.06);
 }
@@ -249,5 +264,6 @@
     .submenu a {
         padding: var(--spacing-sm) var(--spacing-lg);
         white-space: nowrap;
-    }
+    }    
+    
 }

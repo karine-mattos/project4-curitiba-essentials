@@ -8,17 +8,35 @@ document.addEventListener('DOMContentLoaded', () => {
     const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
     const newExpanded = !isExpanded;
 
-    // update aria-expanded
     menuButton.setAttribute('aria-expanded', String(newExpanded));
 
-    // update aria-label for screen readers
     menuButton.setAttribute(
       'aria-label',
       newExpanded ? 'Close navigation menu' : 'Open navigation menu'
     );
 
-    // toggle classes for CSS (hamburger ↔ X, menu open ↔ closed)
     menuButton.classList.toggle('is-open', newExpanded);
     menu.classList.toggle('is-open', newExpanded);
   });
+  
+  const slides = document.querySelectorAll('.hero-carousel .hero-slide');
+  let current = 0;
+
+  if (slides.length > 1) {
+    setInterval(() => {
+      slides[current].classList.remove('current');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('current');
+    }, 3200);
+  }
+
+if (window.GLightbox) {
+  GLightbox({
+    selector: '.glightbox',
+    keyboardNavigation: true,
+    arrows: true,
+    loop: true
+  });
+}
+
 });

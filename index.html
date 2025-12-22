@@ -7,6 +7,7 @@
     <meta name="description"
         content="Basic responsive page starter with semantic HTML, modern CSS, and accessibility-friendly patterns.">
     <title>Home | Curitiba Essentials</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/nav.css">
     <link rel="stylesheet" href="css/style.css">
@@ -29,7 +30,7 @@
         <nav aria-label="Primary">
             <ul id="menu" class="menu">
                 <li class="has-submenu">
-                    <a href="">Places to Go</a>
+                    <a href="index.html">Places to Go</a>
                     <ul class="submenu">
                         <li><a href="where-to-stay.html">Where to Stay</a></li>
                         <li><a href="what-to-do.html">What to Do</a></li>
@@ -37,34 +38,132 @@
                     </ul>
                 </li>
 
-                <li><a href="getting-around.html">Getting Around</a></li>
                 <li><a href="about.html">About</a></li>
             </ul>
         </nav>
     </header>
 
     <main id="main">
-        <h1>Homepage</h1>
+        <section class="home-hero">
+            <figure class="hero-carousel" role="group" aria-label="Curitiba hero images">
+                <figure class="hero-slide current">
+                    <img src="images/banner/marcelo-harassen-do-o-wXu8B2Q6hoo-unsplash.jpg"
+                        alt="Botanical Garden of Curitiba">
+                    <figcaption class="figcaption">
+                        <a href="https://unsplash.com/photos/a-couple-of-people-that-are-standing-in-a-garden-wXu8B2Q6hoo?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+                            target="_blank" rel="noopener noreferrer">
+                            Photo by Marcelo Harassen do Ó
+                        </a>
+                    </figcaption>
+                </figure>
+
+                <figure class="hero-slide">
+                    <img src="images/banner/christian-costa-WJVVPmPU5zs-unsplash.jpg" alt="Tangua Park">
+                    <figcaption class="figcaption">
+                        <a href="https://unsplash.com/photos/white-and-brown-concrete-building-under-blue-sky-during-daytime-WJVVPmPU5zs?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+                            target="_blank" rel="noopener noreferrer">
+                            Photo by Christian Costa
+                        </a>
+                    </figcaption>
+                </figure>
+
+                <figure class="hero-slide">
+                    <img src="images/banner/paulo-freitas-y3x-26kay0w-unsplash.jpg" alt="City view">
+                    <figcaption class="figcaption">
+                        <a href="https://unsplash.com/photos/a-city-with-tall-buildings-y3x-26kay0w?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+                            target="_blank" rel="noopener noreferrer">
+                            Photo by Paulo Freitas
+                        </a>
+                    </figcaption>
+                </figure>
+            </figure>
+            <div class="hero-content">
+                <h2>Discover Curitiba</h2>
+                <p>From green spaces to great food, this guide helps you plan your visit with ease.</p>
+            </div>
+        </section>
     </main>
+
+    <p>Curitiba is known for its green spaces, smart city planning, and a calm, walkable vibe that feels different
+        from other big Brazilian cities. It is modern, organized, and full of small surprises, from iconic parks and
+        viewpoints to cozy cafés and lively neighborhoods. </p>
+
+    <p>This guide is a simple starting point for exploring Curitiba like a local. Here you will find quick
+        recommendations on what to do, where to stay, and where to eat, with practical tips to help you plan your
+        days and choose the areas that match your budget and style.</p>
+
+    <section class="places">
+
+        <h1>Places to Go</h1>
+        <div class="video-wrap">
+            <iframe src="https://www.youtube.com/embed/13d_dkht4FE?si=XTLLFfq7M-_7tnPI" title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <div class="places-grid">
+        <article class="attractions">
+            <figure class="figure">
+                <img src="images/square/hotel-daniel-castellano.jpg" alt="Historic Downtown">
+                <figcaption class="figcaption-places"><a
+                        href="https://turismo.curitiba.pr.gov.br/fotos/setor-historico/3689/1723/" target="_blank"
+                        rel="noopener noreferrer">Photo by Daniel
+                        Castellano</a>
+                </figcaption>
+            </figure>
+            <h3>Where to Stay</h3>
+            <p>Find neighborhoods and budget-friendly options for every travel style.</p>
+            <a class="card-button" href="where-to-stay.html" aria-label="View details">View</a>
+        </article>
+        <article class="attractions">
+            <figure class="figure">
+                <img src="images/square/museu-cesar-brustolin.jpg" alt="Oscar Niemeyer Museum">
+                <figcaption class="figcaption-places"><a
+                        href="https://turismo.curitiba.pr.gov.br/fotos/museu-oscar-niemeyer/3664/1721/" target="_blank"
+                        rel="noopener noreferrer">Photo by Cesar
+                        Brustolin/SMCS</a>
+
+                </figcaption>
+            </figure>
+            <h3>What to Do</h3>
+            <p>Top parks, museums, and iconic spots ideas for a perfect day.</p>
+            <a class="card-button" href="what-to-do.html" aria-label="View details">View</a>
+        </article>
+        <article class="attractions">
+            <figure class="figure">
+                <img src="images/square/pexels-daniel-januario-1127884405-20896462.jpg" alt="Barbecue">
+                <figcaption class="figcaption-places"><a href="https://www.pexels.com/photo/churrasco-barbecue-20896462"
+                        target="_blank" rel="noopener noreferrer">Photo
+                        by Daniel Januario</a>
+
+                </figcaption>
+            </figure>
+            <h3>Where to Eat</h3>
+            <p>Classic Curitiba food from cheap bites to nice dinners.</p>
+            <a class="card-button" href="where-to-eat.html" aria-label="View details">View</a>
+        </article>
+    </div>
 
     <footer class="site-footer">
 
-        <p>Created by Karine Mattos 2025</p>
+        <p>Created by Karine Mattos @ 2025</p>
 
     </footer>
 
-    <!-- Leave this as the last thing before the closing /body tag -->
-    <!-- jQuery via CDN with modern dynamic fallback -->
+
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"
-        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
     <script>
         if (!window.jQuery) {
             const fallback = document.createElement('script');
             fallback.src = 'js/vendor/jquery-3.7.1.min.js';
-            fallback.defer = true;
             document.head.appendChild(fallback);
         }
     </script>
+
     <script src="js/main.js" defer></script>
 </body>
 
